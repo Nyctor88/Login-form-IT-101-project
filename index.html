@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <section>
+      <div class="login-box">
+        <form action="home.html" method="get">
+          <h2>Login</h2>
+          <!-- i used title attribute for user help -->
+          <div
+            class="input-box"
+            title="Enter a valid email (e.g. example@email.com)"
+          >
+            <span class="icon"><ion-icon name="mail"></ion-icon></span>
+            <input type="email" id="email" placeholder=" " />
+            <label>Email</label>
+          </div>
+          <!-- i used title attribute for user help -->
+          <div class="input-box" title="Enter your password">
+            <span class="icon"><ion-icon name="lock-closed"></ion-icon></span>
+            <input type="password" id="password" placeholder=" " />
+            <label>Password</label>
+          </div>
+          <div class="remember-forgot">
+            <label><input type="checkbox" />Remember me</label>
+            <a href="#">Forgot Password?</a>
+          </div>
+          <!-- disbaled ang button while wala pay email and password -->
+          <button type="submit" disabled>Login</button>
+          <div class="register-link">
+            <p>Don't have an account? <a href="#">Register</a></p>
+          </div>
+        </form>
+      </div>
+      <!-- icons  -->
+      <script
+        type="module"
+        src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"
+      ></script>
+      <script
+        nomodule
+        src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"
+      ></script>
+    </section>
+    <script src="script.js"></script>
+  </body>
+</html>
